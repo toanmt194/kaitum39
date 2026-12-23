@@ -39,3 +39,7 @@ getgenv().kaitum39questConfig = {
  
 
 }
+
+ 
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/toanmt194/kaitum39/refs/heads/main/main.lua"))()
